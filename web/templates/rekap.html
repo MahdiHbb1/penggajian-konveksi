@@ -42,7 +42,7 @@
           <td>{{rupiah .GajiBruto}}</td>
           <td>{{rupiah .PotonganKasbon}}</td>
           <td>{{rupiah .GajiBersih}}</td>
-          <td><a href="/slip/{{.PeriodeID}}/{{.PekerjaID}}">Lihat slip</a></td>
+          <td><a class="btn btn-kecil btn-sekunder" href="/slip/{{.PeriodeID}}/{{.PekerjaID}}">Lihat slip</a></td>
         </tr>
         {{else}}
         <tr><td class="kosong" colspan="6">Belum ada data.</td></tr>
@@ -67,7 +67,7 @@
           <td>{{rupiah .GajiBruto}}</td>
           <td>{{rupiah .PotonganKasbon}}</td>
           <td>{{rupiah .GajiBersih}}</td>
-          <td><a href="/slip/{{.PeriodeID}}/{{.PekerjaID}}">Lihat slip</a></td>
+          <td><a class="btn btn-kecil btn-sekunder" href="/slip/{{.PeriodeID}}/{{.PekerjaID}}">Lihat slip</a></td>
         </tr>
         {{else}}
         <tr><td class="kosong" colspan="6">Belum ada data.</td></tr>
@@ -92,5 +92,5 @@
 
 {{end}}
 
-<p class="owner">Pemilik: Fadli | Modul 6</p>
+<p class="owner">Developer: Fadli | Modul 6</p>
 {{end}}

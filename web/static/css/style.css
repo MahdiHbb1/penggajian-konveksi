@@ -116,8 +116,9 @@ a { color: var(--accent); }
 }
 
 .card h2, .card h3 { margin: 0 0 6px; font-size: .95rem; color: var(--muted); font-weight: 600; }
-.card .angka { font-size: 1.7rem; font-weight: 700; }
-.card .ket { color: var(--muted); font-size: .88rem; }
+.card .angka { font-size: 1.7rem; font-weight: 700; margin: 4px 0; }
+.ket, .card .ket { color: var(--muted); font-size: .88rem; }
+.panel > .ket, .slip > .ket { margin: 12px 0 0; }
 
 .panel {
   background: var(--surface);
@@ -176,6 +177,7 @@ input, select, textarea {
   font: inherit;
 }
 textarea { min-height: 90px; }
+td input, td select { margin-top: 0; }
 
 .aksi { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
 
