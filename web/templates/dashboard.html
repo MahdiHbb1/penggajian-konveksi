@@ -57,7 +57,7 @@
           <td>{{.Status}}</td>
           <td>
             {{if or (eq (printf "%s" .Status) "DIHITUNG") (eq (printf "%s" .Status) "DITUTUP")}}
-            <a href="/rekap/{{.ID}}">Rekap</a>
+            <a class="btn btn-kecil btn-sekunder" href="/rekap/{{.ID}}">Rekap</a>
             {{else}}
             -
             {{end}}
@@ -71,5 +71,5 @@
   </div>
 </section>
 
-<p class="owner">Pemilik: Fadli | Modul 6</p>
+<p class="owner">Developer: Fadli | Modul 6</p>
 {{end}}

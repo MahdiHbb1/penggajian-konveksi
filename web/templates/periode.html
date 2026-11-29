@@ -25,7 +25,7 @@
                 <button class="btn btn-kecil" type="submit">{{if eq .Status "DIHITUNG"}}Hitung ulang{{else}}Hitung gaji{{end}}</button>
               </form>
               {{if eq .Status "DIHITUNG"}}
-              <a href="/periode/{{.ID}}/tutup">Tutup periode</a>
+              <a class="btn btn-kecil btn-sekunder" href="/periode/{{.ID}}/tutup">Tutup periode</a>
               {{end}}
               {{end}}
             </td>
@@ -56,5 +56,5 @@
     <p><a href="/koreksi">Kelola koreksi gaji</a></p>
   </section>
 </div>
-<p class="owner">Pemilik: Anya | Modul 5</p>
+<p class="owner">Developer: Anya | Modul 5</p>
 {{end}}

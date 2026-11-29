@@ -9,7 +9,20 @@ Proyek akhir mata kuliah Pemrograman Web. Aplikasi Go dengan enam modul, 17 hala
 - `html/template` dan CSS sederhana
 - Tanpa framework frontend
 
-## Menjalankan
+## Menjalankan Cepat di Lokal (Windows PowerShell — 1 Perintah)
+
+Untuk langsung menjalankan MySQL lokal, menyiapkan `.env`, mengisi database lengkap dengan data contoh untuk seluruh menu (`database/seed_demo.sql`), membuat akun lokal (`admin` & `pemilik`), dan menyalakan server:
+
+```powershell
+.\scripts\jalankan-lokal.ps1 -Demo
+```
+
+- Jika ingin mereset database lokal kembali ke kondisi awal demo: `.\scripts\jalankan-lokal.ps1 -ResetDemo`
+- Jika MySQL lokal memakai password root: tambahkan `-MySQLPassword "password_root"`
+- Setelah muncul `Sistem Penggajian berjalan di http://localhost:8080`, buka `http://localhost:8080`.
+- `database/seed_demo.sql` hanya berisi data contoh operasional (tanpa akun/password). Skrip akan meminta password lokal sekali saat tabel `pengguna` masih kosong.
+
+## Menjalankan Manual
 
 ```bash
 cp .env.example .env
@@ -19,14 +32,16 @@ go run ./cmd/server
 
 Buka `http://localhost:8080`.
 
-## Menyiapkan MySQL
+## Menyiapkan MySQL Manual
 
 ```bash
 mysql -u root -p < database/schema.sql
 mysql -u root -p < database/seed.sql
+# Opsional, bila ingin mengisi contoh data lengkap untuk demo:
+mysql -u root -p < database/seed_demo.sql
 ```
 
-`seed.sql` berisi dua shift: Pagi 07.00-15.00 dan Siang 15.00-23.00.
+`seed.sql` berisi dua shift: Pagi 07.00-15.00 dan Siang 15.00-23.00. `seed_demo.sql` opsional berisi data contoh pekerja, jadwal, absensi, kasbon, periode, slip, dan koreksi (tanpa akun).
 
 ## Membuat Akun Pengguna
 
